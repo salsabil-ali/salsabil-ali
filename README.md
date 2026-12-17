@@ -13,9 +13,7 @@
 <a href="https://www.linkedin.com/in/salsabil-ali-90a414371?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="salsabil ali" height="30" width="40" /></a>
 </p>
 
-<!-- <img src="https://raw.githubusercontent.com/salsabil-ali/salsabilali-/main/cat.gif" alt="cute coding cat gif" height="150" align="right" /> -->
-
-<img src="https://raw.githubusercontent.com/salsabil-ali/salsabil-ali/main/Scuba.gif" alt="scuba dancing cat sticker" height="150" align="right" />
+<img src="./Scuba.gif" alt="scuba dancing cat sticker" height="150" align="right" />
 
 <h3 align="left">Languages, Testing Tools & Frameworks:</h3>
 <p align="left">
@@ -36,10 +34,3 @@
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a> 
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a> 
 </p>
-
-<br />
-
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=salsabil-ali&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salsabil-ali&layout=compact&theme=tokyonight" height="150" alt="top langs" />
-</div> -->
